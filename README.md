@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**linaina2122/linaina2122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```c
+#include <stdio.h>
 
-Here are some ideas to get you started:
+int main() {
+    printf("╔══════════════════════════════════════════╗\n");
+    printf("║       Welcome to Panda's Profile!        ║\n");
+    printf("╚══════════════════════════════════════════╝\n\n");
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    printf("Name     : CHAREF Hajar\n");
+    printf("Role     : Software Engineer\n\n");
+
+    printf("------------ Skills ------------\n");
+    printf("   |-- C / C++\n");
+    printf("   +-- TypeScript / JavaScript\n\n");
+
+    printf("------------ Goals -------------\n");
+    printf("  Goal               : Have fun creating interesting things!\n");
+    printf("  Fun Fact           : I debug without coffee = anger issues\n\n");
+
+    printf("------------ Contact -----------\n");
+    printf("  GitHub   : github.com/linaina2122\n");
+    printf("  Email    : hajarcharef@gmail.com\n");
+    printf("  LinkedIn : linkedin.com/in/hajar-charef\n\n");
+
+    printf("  Mood : happy > first error > WHY > rage mode > I am a GENIUS > dead inside\n");
+
+    return 0;
+}
+```
