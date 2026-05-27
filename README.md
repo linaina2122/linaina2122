@@ -11,7 +11,7 @@ int main() {
     printf("Role     : Software Engineer\n\n");
 
     printf("------------ Skills ------------\n");
-    printf("   |-- C / C++\n");
+    printf("   |-- C / C++ / Golang\n");
     printf("   +-- TypeScript / JavaScript\n\n");
 
     printf("------------ Goals -------------\n");
