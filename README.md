@@ -20,7 +20,7 @@ int main() {
 
     printf("------------ Contact -----------\n");
     printf("  GitHub   : github.com/linaina2122\n");
-    printf("  Email    : hajarcharef@gmail.com\n");
+    printf("  Email    : hajarcharef2@gmail.com\n");
     printf("  LinkedIn : linkedin.com/in/hajar-charef\n\n");
 
     printf("  Mood : happy > first error > WHY > rage mode > I am a GENIUS > dead inside\n");
